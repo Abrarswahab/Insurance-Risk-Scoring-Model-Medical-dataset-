@@ -78,8 +78,8 @@ for lr in lrs:
                         'units': units,
                         'layers': num_layers
                     }
-                    best_model = model          # ✅ save trained model
-                    best_history = history      # ✅ save correct history
+                    best_model = model          #  save trained model
+                    best_history = history      #  save correct history
 
 print("\n--- Tuning Complete ---")
 print(f"Best Val MAE: {best_mae:.2f}")
